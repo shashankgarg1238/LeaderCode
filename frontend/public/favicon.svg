@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="leadercode-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Brand Badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#leadercode-bg)" />
+
+  <!-- Code Brackets </> -->
+  <path
+    d="M23 23L14 32L23 41"
+    stroke="#ffffff"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M41 23L50 32L41 41"
+    stroke="#ffffff"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M35.5 19L28.5 45"
+    stroke="#dbeafe"
+    stroke-width="4.75"
+    stroke-linecap="round"
+  />
+</svg>
